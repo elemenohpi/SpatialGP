@@ -103,6 +103,8 @@ class SpatialGP:
         else:
             # normal run with no checkpointing
             pop_obj.generate_population()
+       
+       
         evolver_obj = self.evolver_class(self.config, pop_obj, fitness_obj)
 
         best_fitness = evolver_obj.run(checkpointing)

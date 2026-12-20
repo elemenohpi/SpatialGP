@@ -8,7 +8,7 @@ class OP_SUM(AbstractOperator):
     def __init__(self):
         super().__init__()
         pass
-
+    
     def eval(self, a):
         if a[0] == float("inf"):
             a[0] = sys.float_info.max
